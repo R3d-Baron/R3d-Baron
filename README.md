@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Arnab Ghosh; Male; 28+;
+- 👋 Hi, I’m Arnab Ghosh; Male; 30+;
 - 💻 Working as a Software Development Engineer
 
 - 👀 I’m interested in : Web developement.
