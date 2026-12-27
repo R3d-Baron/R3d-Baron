@@ -90,6 +90,8 @@ I'm a Software Development Engineer passionate about building modern, scalable, 
 
 <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=R3d-Baron&layout=compact&theme=tokyonight&hide_border=true" /> -->
 
+<img src="https://ghstats.dev/api/mini?username=R3d-Baron&metric=repos&style=for-the-badge&label=Repositories" />
+
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=R3d-Baron&theme=tokyonight&hide_border=true" />
