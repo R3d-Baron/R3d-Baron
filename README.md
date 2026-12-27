@@ -7,10 +7,10 @@
 
 - 💞️ I’m looking to collaborate on : projects on the above-mentioned topics.
 - 📫 How to reach me: 
-        Email me @ arnabtinku@gmail.com or @ arnab.develops@gmail.com or @ arnab.dev24x7@gmail.com ; 
-        LinkedIn : www.linkedin.com/in/arnab-ghosh05 ; 
-        Whatsapp : 9804695276; 
-        Call: 9123345538.
+        - Email me @ arnabtinku@gmail.com or @ arnab.develops@gmail.com or @ arnab.dev24x7@gmail.com ;
+        - LinkedIn : www.linkedin.com/in/arnab-ghosh05 ; 
+        - WhatsApp : 9804695276; 
+        - Call: 9123345538.
 
 <!---
 R3d-Baron/R3d-Baron is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
